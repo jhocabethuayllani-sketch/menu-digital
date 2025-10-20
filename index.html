@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menú Digital De un Restaurante</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="titulo-banner">
+    <h1>🍽️ Menú Digital de un Restaurante </h1>
+  </div>
+</header>
+
+<main id="pantalla-principal">
+  <div class="opciones-principales">
+    <div class="opcion" data-tipo="comidas">
+      <img src="images-44.jpg" alt="Comidas">
+      <div class="descripcion">
+        <h2>Comidas</h2>
+        <p>Deliciosos platos tradicionales bolivianos.</p>
+      </div>
+    </div>
+    <div class="opcion" data-tipo="sopas">
+      <img src="sopas.jpg" alt="Sopas">
+      <div class="descripcion">
+        <h2>Sopas</h2>
+        <p>Sopas calientes y nutritivas para todos los gustos.</p>
+      </div>
+    </div>
+    <div class="opcion" data-tipo="postres">
+      <img src="postres.jpg" alt="Postres">
+      <div class="descripcion">
+        <h2>Postres</h2>
+        <p>Dulces tradicionales y modernos que encantan a todos.</p>
+      </div>
+    </div>
+    <div class="opcion" data-tipo="jugos">
+      <img src="jugos.jpg" alt="Jugos">
+      <div class="descripcion">
+        <h2>Jugos</h2>
+        <p>Jugos naturales y refrescantes para cada ocasión.</p>
+      </div>
+    </div>
+  </div>
+</main>
+
+<section id="menu-detalle" class="oculto">
+  <button id="volver">← Volver</button>
+  <h2 id="titulo-menu"></h2>
+  <div id="lista-productos"></div>
+</section>
+
+<button id="abrir-carrito" class="btn-carrito">🛒</button>
+
+<div id="carrito" class="carrito-oculto">
+  <div class="carrito-contenido">
+    <button id="cerrar-carrito">✖</button>
+    <h2>Tu pedido</h2>
+    <div id="items-carrito"></div>
+    <p id="total"></p>
+
+    <h3>💳 pague</h3>
+    <div class="pago">
+      <button id="pago-tarjeta">Pagar con Tarjeta</button>
+      <button id="pago-qr">Pagar con QR</button>
+    </div>
+
+    <div id="form-tarjeta" class="oculto">
+      <h4>Datos de Tarjeta</h4>
+      <input type="text" placeholder="Nombre en la tarjeta">
+      <input type="text" placeholder="Número de tarjeta">
+      <input type="text" placeholder="MM/AA">
+      <input type="text" placeholder="CVV">
+      <button id="confirmar-tarjeta">Confirmar</button>
+    </div>
+
+    <div id="imagen-qr" class="oculto">
+      <h4>Escanea para pagar</h4>
+      <img src="qr.jpg" alt="Imagen QR (reemplaza con la tuya)">
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

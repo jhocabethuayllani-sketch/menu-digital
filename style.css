@@ -1,0 +1,242 @@
+/* TIPOGRAFÍA LOCAL MODERNA */
+body {
+  font-family: "Segoe UI", "Roboto", "Arial", sans-serif;
+  background-color: #000;
+  color: #fff;
+  margin: 0;
+}
+
+/* HEADER TITULO MODERNO */
+header {
+  background: linear-gradient(90deg, #ff2b2b, #ff7b7b);
+  padding: 25px 0;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(255,0,0,0.6);
+}
+
+.titulo-banner h1 {
+  font-size: 2.8rem;
+  font-weight: 800;
+  letter-spacing: 2px;
+  color: #fff;
+  text-transform: uppercase;
+  text-shadow: 2px 2px 12px rgba(0,0,0,0.7);
+}
+
+/* OPCIONES PRINCIPALES INICIO */
+.opciones-principales {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  padding: 50px 20px;
+}
+
+.opcion {
+  background: #111;
+  border: 2px solid #ff2b2b;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  width: 420px;
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+}
+
+.opcion:hover {
+  transform: scale(1.06);
+  box-shadow: 0 0 25px #ff2b2b;
+}
+
+.opcion img {
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 20px 0 0 20px;
+}
+
+.descripcion {
+  padding: 20px;
+  text-align: left;
+}
+
+.descripcion h2 {
+  color: #ff4b4b;
+  font-size: 1.6rem;
+  margin-bottom: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.descripcion p {
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 400;
+  letter-spacing: 0.5px;
+}
+
+/* PRODUCTOS DETALLE */
+#lista-productos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.producto {
+  background: #111;
+  border: 2px solid #ff2b2b;
+  border-radius: 15px;
+  padding: 15px;
+  transition: 0.3s;
+}
+
+.producto img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.producto h3 {
+  color: #ff4b4b;
+  margin: 10px 0 5px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.producto button {
+  background: #ff2b2b;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  width: 100%;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.producto button:hover {
+  background: #ff4b4b;
+}
+
+/* OCULTO */
+.oculto { display: none; }
+
+/* BOTÓN CARRITO */
+.btn-carrito {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #ff2b2b;
+  color: white;
+  border: none;
+  border-radius: 50px;
+  padding: 15px 20px;
+  font-size: 1.3rem;
+  cursor: pointer;
+  box-shadow: 0 0 10px rgba(255,0,0,0.6);
+}
+
+/* MODAL CARRITO */
+#carrito {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  display: none;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(0,0,0,0.85);
+  z-index: 1000;
+}
+
+#carrito.mostrar {
+  display: flex;
+}
+
+.carrito-contenido {
+  background: #111;
+  border: 2px solid #ff2b2b;
+  padding: 20px;
+  border-radius: 15px;
+  width: 90%;
+  max-width: 450px;
+  position: relative;
+  text-align: center;
+}
+
+/* CERRAR CARRITO */
+#cerrar-carrito {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: transparent;
+  border: none;
+  color: #ff4b4b;
+  font-size: 1.3rem;
+  cursor: pointer;
+}
+
+/* ITEMS DEL CARRITO */
+#items-carrito p {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 8px 0;
+  font-weight: 500;
+}
+
+/* BOTÓN QUITAR PRODUCTO */
+.btn-quitar {
+  background: transparent;
+  border: none;
+  color: #ff4b4b;
+  font-size: 1rem;
+  cursor: pointer;
+}
+.btn-quitar:hover {
+  color: #ff2b2b;
+}
+
+/* FORMULARIO DE TARJETA */
+#form-tarjeta input {
+  display: block;
+  margin: 8px auto;
+  padding: 10px;
+  width: 80%;
+  border-radius: 8px;
+  border: 1px solid #ff4b4b;
+  background: #222;
+  color: white;
+  font-weight: 500;
+}
+
+/* BOTONES DE PAGO */
+.pago button {
+  background: #ff2b2b;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  margin: 5px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+.pago button:hover {
+  background: #ff4b4b;
+}
+
+/* IMAGEN QR */
+#imagen-qr img {
+  max-width: 200px;   /* ancho máximo */
+  max-height: 200px;  /* alto máximo */
+  width: auto;
+  height: auto;
+  display: block;
+  margin: 20px auto;  /* centrado horizontal */
+  border-radius: 10px;
+  border: 2px solid #ff2b2b;
+}
